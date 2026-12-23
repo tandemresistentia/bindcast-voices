@@ -1,0 +1,7 @@
+Supertonic 3 by Supertone
+Source: https://huggingface.co/Supertone/supertonic-3/tree/3cadd1ee6394adea1bd021217a0e650ede09a323
+BigScience Open RAIL-M License. Use and distribution are subject to LICENSE.txt, including section 5 and Attachment A.
+You must clearly disclose that the speech is machine generated.
+
+Bindcast modified this Supertonic 3 model. Eligible weights were quantized to INT8 with per-channel scales and stored with DequantizeLinear nodes.
+This pack includes all ten original voice styles F1-F5 and M1-M5.
